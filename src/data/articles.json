@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "clean-architecture-frontend",
+    "date": "2026-02-27",
+    "readingTime": "4 min",
+    "tags": [
+      "Architecture",
+      "Frontend"
+    ],
+    "title": {
+      "fa": "ساختار تمیز در فرانت‌اند: از پوشه‌بندی تا کامپوننت",
+      "en": "Clean frontend architecture: from folders to components"
+    },
+    "excerpt": {
+      "fa": "چطور پروژه را طوری بچینیم که بعداً توسعه‌اش دردسر نشود؟",
+      "en": "How to structure a project so scaling later doesn’t hurt."
+    },
+    "content": {
+      "fa": "<p>اصل اول: <strong>یک الگوی ثابت</strong> برای پوشه‌ها داشته باش. صفحات در <code>pages</code>، اجزاء در <code>components</code>، داده‌ها در <code>data</code>.</p><p>اصل دوم: UI را جدا از منطق نگه دار. کامپوننت‌های UI در <code>components/ui</code> و منطق‌ها در <code>composables</code>.</p>",
+      "en": "<p>Rule #1: keep a <strong>consistent</strong> folder convention. Pages in <code>pages</code>, components in <code>components</code>, data in <code>data</code>.</p><p>Rule #2: separate UI from logic. UI pieces in <code>components/ui</code>, logic in <code>composables</code>.</p>"
+    }
+  },
+  {
+    "slug": "color-psychology-ui",
+    "date": "2026-02-20",
+    "readingTime": "3 min",
+    "tags": [
+      "Design",
+      "UX"
+    ],
+    "title": {
+      "fa": "روانشناسی رنگ در UI: چرا آبی انتخاب امنی است؟",
+      "en": "Color psychology in UI: why blue is a safe bet"
+    },
+    "excerpt": {
+      "fa": "آبی معمولاً حس اعتماد می‌دهد؛ اما چگونه درست استفاده کنیم؟",
+      "en": "Blue often signals trust—how to use it properly?"
+    },
+    "content": {
+      "fa": "<p>آبی برای برندهای B2B و محصولاتی که <strong>اعتماد</strong> مهم است عالی است. اما باید با اکسنت گرم (مثلاً کهربایی) برای CTA متعادل شود.</p>",
+      "en": "<p>Blue works well for B2B brands where <strong>trust</strong> matters. Balance it with a warm accent (e.g., amber) for CTAs.</p>"
+    }
+  }
+]

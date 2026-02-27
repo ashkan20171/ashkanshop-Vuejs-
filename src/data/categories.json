@@ -1,0 +1,42 @@
+[
+  {
+    "id": "all",
+    "name": {
+      "fa": "همه",
+      "en": "All"
+    },
+    "icon": "cat:all"
+  },
+  {
+    "id": "electronics",
+    "name": {
+      "fa": "الکترونیک",
+      "en": "Electronics"
+    },
+    "icon": "cat:electronics"
+  },
+  {
+    "id": "fashion",
+    "name": {
+      "fa": "مد و پوشاک",
+      "en": "Fashion"
+    },
+    "icon": "cat:fashion"
+  },
+  {
+    "id": "home",
+    "name": {
+      "fa": "خانه و زندگی",
+      "en": "Home & Living"
+    },
+    "icon": "cat:home"
+  },
+  {
+    "id": "sports",
+    "name": {
+      "fa": "ورزش",
+      "en": "Sports"
+    },
+    "icon": "cat:sports"
+  }
+]

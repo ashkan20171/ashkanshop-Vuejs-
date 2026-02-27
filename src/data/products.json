@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p1001",
+    "sku": "ASH-ELEC-1001",
+    "title": {
+      "fa": "هدفون بی‌سیم Ashkan Air",
+      "en": "Ashkan Air Wireless Headphones"
+    },
+    "description": {
+      "fa": "صدای شفاف، نویزکنسلینگ و باتری طولانی. مناسب کار و سفر.",
+      "en": "Clear sound, ANC, and long battery life—built for work and travel."
+    },
+    "category": "electronics",
+    "price": 89.99,
+    "salePrice": 69.99,
+    "rating": 4.6,
+    "reviewsCount": 124,
+    "stock": 37,
+    "badges": [
+      "sale",
+      "popular"
+    ],
+    "colors": [
+      "midnight",
+      "sand",
+      "mint"
+    ],
+    "images": [
+      "img:p1001_midnight",
+      "img:p1001_sand",
+      "img:p1001_mint"
+    ]
+  },
+  {
+    "id": "p1002",
+    "sku": "ASH-HOME-2001",
+    "title": {
+      "fa": "چراغ مطالعه هوشمند",
+      "en": "Smart Desk Lamp"
+    },
+    "description": {
+      "fa": "تنظیم نور گرم/سرد، تایمر خواب و کنترل لمسی.",
+      "en": "Warm/cool modes, sleep timer, and touch controls."
+    },
+    "category": "home",
+    "price": 39.5,
+    "salePrice": null,
+    "rating": 4.3,
+    "reviewsCount": 58,
+    "stock": 21,
+    "badges": [
+      "new"
+    ],
+    "colors": [
+      "white",
+      "black"
+    ],
+    "images": [
+      "img:p1002_white",
+      "img:p1002_black"
+    ]
+  },
+  {
+    "id": "p1003",
+    "sku": "ASH-SPRT-3001",
+    "title": {
+      "fa": "قمقمه ورزشی ۱ لیتری",
+      "en": "1L Sports Bottle"
+    },
+    "description": {
+      "fa": "سبک، ضدنشتی و مناسب تمرینات سنگین.",
+      "en": "Lightweight, leak-proof, and gym-ready."
+    },
+    "category": "sports",
+    "price": 14.99,
+    "salePrice": 12.49,
+    "rating": 4.7,
+    "reviewsCount": 201,
+    "stock": 0,
+    "badges": [
+      "sale"
+    ],
+    "colors": [
+      "blue",
+      "red"
+    ],
+    "images": [
+      "img:p1003_blue",
+      "img:p1003_red"
+    ]
+  },
+  {
+    "id": "p1004",
+    "sku": "ASH-FASH-4001",
+    "title": {
+      "fa": "هودی مینیمال",
+      "en": "Minimal Hoodie"
+    },
+    "description": {
+      "fa": "پارچه نرم، برش تمیز و مناسب استایل روزمره.",
+      "en": "Soft fabric, clean cut, everyday style."
+    },
+    "category": "fashion",
+    "price": 49.0,
+    "salePrice": null,
+    "rating": 4.4,
+    "reviewsCount": 77,
+    "stock": 15,
+    "badges": [
+      "popular"
+    ],
+    "colors": [
+      "charcoal",
+      "cream"
+    ],
+    "images": [
+      "img:p1004_charcoal",
+      "img:p1004_cream"
+    ]
+  },
+  {
+    "id": "p1005",
+    "sku": "ASH-ELEC-1002",
+    "title": {
+      "fa": "کیبورد مکانیکی",
+      "en": "Mechanical Keyboard"
+    },
+    "description": {
+      "fa": "سوییچ نرم، نور پس‌زمینه و مناسب برنامه‌نویسی.",
+      "en": "Smooth switches, backlight, great for coding."
+    },
+    "category": "electronics",
+    "price": 109.0,
+    "salePrice": 99.0,
+    "rating": 4.5,
+    "reviewsCount": 93,
+    "stock": 8,
+    "badges": [
+      "sale"
+    ],
+    "colors": [
+      "graphite",
+      "ice"
+    ],
+    "images": [
+      "img:p1005_graphite",
+      "img:p1005_ice"
+    ]
+  },
+  {
+    "id": "p1006",
+    "sku": "ASH-HOME-2002",
+    "title": {
+      "fa": "ست ظرف نگهدارنده",
+      "en": "Storage Container Set"
+    },
+    "description": {
+      "fa": "درپوش قفل‌دار، مناسب یخچال و فریزر.",
+      "en": "Locking lids, fridge & freezer friendly."
+    },
+    "category": "home",
+    "price": 24.99,
+    "salePrice": null,
+    "rating": 4.1,
+    "reviewsCount": 41,
+    "stock": 34,
+    "badges": [],
+    "colors": [
+      "clear"
+    ],
+    "images": [
+      "img:p1006_clear"
+    ]
+  }
+]

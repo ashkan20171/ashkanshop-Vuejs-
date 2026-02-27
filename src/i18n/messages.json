@@ -1,0 +1,336 @@
+{
+  "fa": {
+    "brand": "Ashkan",
+    "nav": {
+      "home": "خانه",
+      "shop": "فروشگاه",
+      "blog": "وبلاگ",
+      "about": "درباره ما",
+      "privacy": "حریم خصوصی",
+      "account": "حساب",
+      "orders": "سفارش‌ها",
+      "admin": "مدیریت",
+      "wishlist": "علاقه‌مندی‌ها",
+      "login": "ورود",
+      "contact": "تماس",
+      "faq": "سوالات پرتکرار",
+      "shipping": "ارسال/مرجوعی",
+      "terms": "قوانین",
+      "compare": "مقایسه",
+      "searchPh": "جستجو در محصولات…",
+      "noSearch": "نتیجه‌ای نیست",
+      "categories": "دسته‌بندی‌ها",
+      "trackOrder": "پیگیری سفارش",
+      "search": "جستجو",
+      "viewAll": "دیدن همه نتایج"
+    },
+    "actions": {
+      "search": "جستجو",
+      "addToCart": "افزودن به سبد",
+      "buyNow": "خرید فوری",
+      "view": "مشاهده",
+      "remove": "حذف",
+      "clear": "پاک کردن",
+      "apply": "اعمال",
+      "checkout": "تسویه حساب",
+      "continueShopping": "ادامه خرید",
+      "save": "ذخیره",
+      "signIn": "ورود",
+      "signOut": "خروج",
+      "delete": "حذف"
+    },
+    "shop": {
+      "title": "فروشگاه",
+      "filters": "فیلترها",
+      "sort": "مرتب‌سازی",
+      "sortOptions": {
+        "featured": "پیشنهادی",
+        "priceAsc": "ارزان‌تر",
+        "priceDesc": "گران‌تر",
+        "rating": "امتیاز",
+        "new": "جدیدترین"
+      },
+      "inStock": "موجود",
+      "outOfStock": "ناموجود",
+      "freeShipping": "ارسال رایگان برای سفارش‌های بالای ۵۰€",
+      "coupon": "کد تخفیف",
+      "couponHint": "مثلاً: ASHKAN10"
+    },
+    "cart": {
+      "title": "سبد خرید",
+      "empty": "سبد خرید شما خالی است.",
+      "subtotal": "جمع جزء",
+      "shipping": "ارسال",
+      "tax": "مالیات",
+      "total": "جمع کل"
+    },
+    "checkout": {
+      "title": "تسویه حساب",
+      "customer": "مشخصات",
+      "shipping": "ارسال",
+      "payment": "پرداخت",
+      "placeOrder": "ثبت سفارش",
+      "success": "سفارش شما با موفقیت ثبت شد!"
+    },
+    "badges": {
+      "sale": "تخفیف",
+      "new": "جدید",
+      "popular": "محبوب"
+    },
+    "footer": {
+      "tagline": "تجربه خرید سریع، امن و حرفه‌ای.",
+      "rights": "تمام حقوق محفوظ است.",
+      "contact": "تماس",
+      "faq": "FAQ",
+      "shipping": "ارسال و مرجوعی",
+      "terms": "قوانین و شرایط",
+      "trackOrder": "پیگیری سفارش",
+      "invoice": "فاکتور"
+    },
+    "errors": {
+      "notFound": "صفحه مورد نظر پیدا نشد."
+    },
+    "wishlist": {
+      "title": "علاقه‌مندی‌ها"
+    },
+    "auth": {
+      "loginTitle": "ورود",
+      "loginHint": "برای ادامه وارد حساب شوید (دمو).",
+      "registerTitle": "ثبت‌نام",
+      "registerHint": "ساخت حساب در دمو (فقط مرورگر).",
+      "login": "ورود",
+      "register": "ثبت‌نام"
+    },
+    "account": {
+      "title": "حساب کاربری"
+    },
+    "orders": {
+      "title": "سفارش‌ها"
+    },
+    "seo": {
+      "home": "خانه",
+      "shop": "فروشگاه",
+      "product": "محصول",
+      "wishlist": "علاقه‌مندی‌ها",
+      "checkout": "پرداخت",
+      "orderSuccess": "ثبت سفارش",
+      "login": "ورود",
+      "register": "ثبت‌نام",
+      "account": "حساب",
+      "orders": "سفارش‌ها",
+      "orderDetail": "جزئیات سفارش",
+      "blog": "بلاگ",
+      "about": "درباره ما",
+      "privacy": "حریم خصوصی",
+      "notFound": "یافت نشد",
+      "contact": "تماس",
+      "faq": "FAQ",
+      "shippingReturns": "ارسال و مرجوعی",
+      "terms": "قوانین",
+      "compare": "مقایسه",
+      "categories": "دسته‌بندی‌ها",
+      "category": "دسته‌بندی",
+      "admin": "ادمین",
+      "search": "جستجو | اشکان",
+      "trackOrder": "پیگیری سفارش | اشکان",
+      "invoice": "فاکتور | اشکان"
+    },
+    "compare": {
+      "title": "مقایسه محصولات",
+      "subtitle": "حداقل دو محصول را انتخاب کنید تا مقایسه شوند.",
+      "itemsSelected": "محصول برای مقایسه انتخاب شده",
+      "go": "رفتن به صفحه مقایسه",
+      "needTwo": "برای مقایسه حداقل ۲ محصول لازم است.",
+      "add": "افزودن به مقایسه",
+      "on": "در مقایسه"
+    },
+    "product": {
+      "zoom": "بزرگ‌نمایی تصویر",
+      "clickToZoom": "برای بزرگ‌نمایی کلیک کنید",
+      "imageN": "تصویر {n}",
+      "price": "قیمت",
+      "rating": "امتیاز",
+      "stock": "موجودی",
+      "category": "دسته‌بندی"
+    },
+    "reviews": {
+      "title": "نظرات کاربران",
+      "subtitle": "تجربه‌تان را کوتاه و دقیق بنویسید.",
+      "name": "نام",
+      "namePh": "مثلاً اشکان",
+      "rating": "امتیاز",
+      "text": "متن نظر",
+      "textPh": "این محصول را چطور دیدید؟",
+      "submit": "ثبت نظر",
+      "notice": "نظرات فعلاً در مرورگر ذخیره می‌شوند (تا زمان اتصال به بک‌اند).",
+      "empty": "هنوز نظری ثبت نشده."
+    }
+  },
+  "en": {
+    "brand": "Ashkan",
+    "nav": {
+      "home": "Home",
+      "shop": "Shop",
+      "blog": "Blog",
+      "about": "About",
+      "privacy": "Privacy",
+      "account": "Account",
+      "orders": "Orders",
+      "admin": "Admin",
+      "wishlist": "Wishlist",
+      "login": "Sign in",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "shipping": "Shipping/Returns",
+      "terms": "Terms",
+      "compare": "Compare",
+      "searchPh": "Search products…",
+      "noSearch": "No matches",
+      "categories": "Categories",
+      "trackOrder": "Track order",
+      "search": "Search",
+      "viewAll": "View all results"
+    },
+    "actions": {
+      "search": "Search",
+      "addToCart": "Add to cart",
+      "buyNow": "Buy now",
+      "view": "View",
+      "remove": "Remove",
+      "clear": "Clear",
+      "apply": "Apply",
+      "checkout": "Checkout",
+      "continueShopping": "Continue shopping",
+      "save": "Save",
+      "signIn": "Sign in",
+      "signOut": "Sign out",
+      "delete": "Delete"
+    },
+    "shop": {
+      "title": "Shop",
+      "filters": "Filters",
+      "sort": "Sort",
+      "sortOptions": {
+        "featured": "Featured",
+        "priceAsc": "Price: low to high",
+        "priceDesc": "Price: high to low",
+        "rating": "Rating",
+        "new": "Newest"
+      },
+      "inStock": "In stock",
+      "outOfStock": "Out of stock",
+      "freeShipping": "Free shipping over €50",
+      "coupon": "Coupon code",
+      "couponHint": "e.g. ASHKAN10"
+    },
+    "cart": {
+      "title": "Cart",
+      "empty": "Your cart is empty.",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "total": "Total"
+    },
+    "checkout": {
+      "title": "Checkout",
+      "customer": "Customer",
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "placeOrder": "Place order",
+      "success": "Order placed successfully!"
+    },
+    "badges": {
+      "sale": "Sale",
+      "new": "New",
+      "popular": "Popular"
+    },
+    "footer": {
+      "tagline": "Fast, secure, professional shopping.",
+      "rights": "All rights reserved.",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "shipping": "Shipping & Returns",
+      "terms": "Terms",
+      "trackOrder": "Track order",
+      "invoice": "Invoice"
+    },
+    "errors": {
+      "notFound": "Page not found."
+    },
+    "wishlist": {
+      "title": "Wishlist"
+    },
+    "auth": {
+      "loginTitle": "Sign in",
+      "loginHint": "Sign in to continue (demo).",
+      "registerTitle": "Create account",
+      "registerHint": "Create an account (browser-only demo).",
+      "login": "Sign in",
+      "register": "Register"
+    },
+    "account": {
+      "title": "Account"
+    },
+    "orders": {
+      "title": "Orders"
+    },
+    "seo": {
+      "home": "Home",
+      "shop": "Shop",
+      "product": "Product",
+      "wishlist": "Wishlist",
+      "checkout": "Checkout",
+      "orderSuccess": "Order placed",
+      "login": "Sign in",
+      "register": "Register",
+      "account": "Account",
+      "orders": "Orders",
+      "orderDetail": "Order details",
+      "blog": "Blog",
+      "about": "About",
+      "privacy": "Privacy",
+      "notFound": "Not found",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "shippingReturns": "Shipping & Returns",
+      "terms": "Terms",
+      "compare": "Compare",
+      "categories": "Categories",
+      "category": "Category",
+      "admin": "Admin",
+      "search": "Search | Ashkan",
+      "trackOrder": "Track Order | Ashkan",
+      "invoice": "Invoice | Ashkan"
+    },
+    "compare": {
+      "title": "Compare products",
+      "subtitle": "Select at least two products to compare.",
+      "itemsSelected": "items selected for compare",
+      "go": "Open compare",
+      "needTwo": "Pick at least 2 products to compare.",
+      "add": "Add to compare",
+      "on": "In compare"
+    },
+    "product": {
+      "zoom": "Zoom image",
+      "clickToZoom": "Click to zoom",
+      "imageN": "Image {n}",
+      "price": "Price",
+      "rating": "Rating",
+      "stock": "Stock",
+      "category": "Category"
+    },
+    "reviews": {
+      "title": "Reviews",
+      "subtitle": "Share a short, honest experience.",
+      "name": "Name",
+      "namePh": "e.g. Ashkan",
+      "rating": "Rating",
+      "text": "Review",
+      "textPh": "How was it?",
+      "submit": "Submit review",
+      "notice": "Reviews are stored locally for now (until backend integration).",
+      "empty": "No reviews yet."
+    }
+  }
+}
